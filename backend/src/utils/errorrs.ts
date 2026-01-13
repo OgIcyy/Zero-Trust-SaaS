@@ -14,3 +14,9 @@ export class conflictError extends AppError {
         super(message, 401)
     }
 }
+
+export class notFoundError extends AppError {
+    constructor(message = 'not found') {
+        super(message, 400)
+    }
+}
