@@ -20,3 +20,15 @@ export class notFoundError extends AppError {
         super(message, 400)
     }
 }
+
+export class doestNotMatchError extends AppError {
+    constructor(message = 'Does not match') {
+        super(message, 401)
+    }
+}
+
+export class validationError extends AppError {
+    constructor(message = 'Validation has failed') {
+        super(message, 403)
+    }
+ }

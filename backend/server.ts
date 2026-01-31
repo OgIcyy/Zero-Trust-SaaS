@@ -33,7 +33,7 @@ app.set("trust proxy", 1);
 
 const PORT = parseInt(process.env.PORT || "3000", 10);
 app.listen(PORT, () => {
-    console.log('Zero trust SASS backend is up and running!');
+    console.log(`Zero trust SASS backend is up and running! on port ${process.env.PORT}`);
 });
 
 // Graceful shutdown
