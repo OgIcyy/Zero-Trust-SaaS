@@ -15,6 +15,12 @@ export class conflictError extends AppError {
     }
 }
 
+export class authError extends AppError {
+    constructor(message = 'authentication failed') {
+        super(message, 401)
+    }
+}
+
 export class notFoundError extends AppError {
     constructor(message = 'not found') {
         super(message, 400)

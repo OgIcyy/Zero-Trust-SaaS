@@ -4,11 +4,17 @@ import { User } from '@prisma/client';
 export interface CreateUser {
     email: string;
     password: string;
+    confirmPassword: string;
+}
+
+export interface CreatedUser {
+    email: string;
 }
 
 export interface logInUser {
     email: string;
     password: string;
+    twofaCode: string;
 }
 
 export interface logOutUser {
